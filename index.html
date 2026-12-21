@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover fresh, seasonal food at LAHARI'S, your neighborhood table.">
+  <title>LAHARI'S | A Neighborhood Table</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="LAHARI'S home">
+      <span class="brand-mark" aria-hidden="true">L</span>
+      <span class="brand-name">LAHARI'S</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">Our story</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Visit us</a>
+    </nav>
+    <a class="header-cta" href="#menu">Discover the menu <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow"><span></span> GOOD FOOD, GOOD COMPANY</p>
+        <h1 id="hero-title">A little more<br>love at the table.</h1>
+        <p class="hero-copy">Seasonal plates, locally sourced ingredients, and the kind of welcome that makes you stay a little longer.</p>
+        <a class="button button-light" href="#menu">Explore our menu <span aria-hidden="true">↓</span></a>
+        <p class="hero-note">NEIGHBORHOOD DINING · EST. 2018</p>
+      </div>
+      <div class="hero-caption"><span>01</span> FRESH FROM OUR KITCHEN</div>
+    </section>
+
+    <section class="story section-wrap" id="about" aria-labelledby="story-title">
+      <div class="story-image-wrap">
+        <img
+          class="story-image"
+          src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+          alt="Warmly lit restaurant dining room ready for guests"
+          loading="lazy"
+        >
+        <div class="image-note"><span>✳</span> Made with care, served with joy.</div>
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow"><span></span> A SEAT AT OUR TABLE</p>
+        <h2 id="story-title">Rooted in good<br>food &amp; good people.</h2>
+        <p>LAHARI'S is a neighborhood restaurant built around the simple pleasure of sharing a beautiful meal. We work with nearby growers, follow the seasons, and make everything we can from scratch.</p>
+        <p>Come by for a slow Sunday brunch, a midweek catch-up, or just one more slice of something delicious. There’s always room at our table.</p>
+        <a class="text-link" href="#contact">A little more about us <span aria-hidden="true">→</span></a>
+        <div class="story-details">
+          <div><strong>Mon – Fri</strong><span>11:30 am – 9:00 pm</span></div>
+          <div><strong>Sat – Sun</strong><span>9:00 am – 10:00 pm</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="section-wrap">
+        <div class="menu-heading">
+          <div>
+            <p class="eyebrow"><span></span> FROM OUR KITCHEN</p>
+            <h2 id="menu-title">A few guest favorites.</h2>
+          </div>
+          <p>Fresh ingredients, familiar comforts, and a little something unexpected. Made here, enjoyed together.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-image-wrap">
+              <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Colorful seasonal garden salad" loading="lazy">
+              <span class="menu-tag">A FRESH FAVORITE</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="dish-heading"><h3>Garden Harvest Bowl</h3><span class="price">$14</span></div>
+              <p>Market greens, roasted seasonal vegetables, crispy chickpeas &amp; lemon tahini.</p>
+              <button class="order-button" type="button" data-dish="Garden Harvest Bowl">Order now <span aria-hidden="true">↗</span></button>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-image-wrap">
+              <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Stone-baked pizza topped with fresh basil" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="dish-heading"><h3>Margherita, Our Way</h3><span class="price">$18</span></div>
+              <p>Slow tomato, creamy mozzarella, garden basil &amp; a drizzle of good olive oil.</p>
+              <button class="order-button" type="button" data-dish="Margherita, Our Way">Order now <span aria-hidden="true">↗</span></button>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-image-wrap">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Grilled burger with lettuce and tomato" loading="lazy">
+              <span class="menu-tag">HOUSE CLASSIC</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="dish-heading"><h3>LAHARI'S Signature Burger</h3><span class="price">$19</span></div>
+              <p>Grilled local beef, sharp cheddar, house pickles &amp; our signature sauce.</p>
+              <button class="order-button" type="button" data-dish="LAHARI'S Signature Burger">Order now <span aria-hidden="true">↗</span></button>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-image-wrap">
+              <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Fresh pasta with herbs and grated cheese" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="dish-heading"><h3>Sunday Garden Pasta</h3><span class="price">$21</span></div>
+              <p>Handmade ribbons, slow-roasted tomatoes, herbs &amp; a little parmesan.</p>
+              <button class="order-button" type="button" data-dish="Sunday Garden Pasta">Order now <span aria-hidden="true">↗</span></button>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-image-wrap">
+              <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Hearty bowl of colorful seasonal soup" loading="lazy">
+              <span class="menu-tag">SEASONAL</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="dish-heading"><h3>Today's Market Soup</h3><span class="price">$12</span></div>
+              <p>A cozy, ever-changing bowl made with what’s lovely at the market today.</p>
+              <button class="order-button" type="button" data-dish="Today's Market Soup">Order now <span aria-hidden="true">↗</span></button>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-image-wrap">
+              <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&amp;fit=crop&amp;w=760&amp;q=85" alt="Strawberry cake with fresh berries" loading="lazy">
+              <span class="menu-tag">SAVE ROOM</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="dish-heading"><h3>Berry &amp; Cream Cake</h3><span class="price">$10</span></div>
+              <p>Soft vanilla sponge, seasonal berries &amp; cloud-light whipped cream.</p>
+              <button class="order-button" type="button" data-dish="Berry & Cream Cake">Order now <span aria-hidden="true">↗</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-section" id="contact" aria-labelledby="visit-title">
+      <div class="visit-content">
+        <p class="eyebrow"><span></span> COME ON IN</p>
+        <h2 id="visit-title">Your table is<br>waiting.</h2>
+        <p>Whether it’s a quick lunch or a long dinner, we’d love to see you.</p>
+        <div class="contact-grid">
+          <div><span class="contact-label">FIND US</span><address>24 Willow Lane<br>Portland, OR 97205</address></div>
+          <div><span class="contact-label">SAY HELLO</span><a href="tel:+15035550148">(503) 555-0148</a><a href="mailto:hello@laharis.example">hello@laharis.example</a></div>
+        </div>
+        <a class="button button-green" href="mailto:hello@laharis.example?subject=Table%20reservation">Plan a visit <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="visit-image" role="img" aria-label="A table set for a cozy restaurant dinner"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home" aria-label="LAHARI'S home">
+      <span class="brand-mark" aria-hidden="true">L</span>
+      <span class="brand-name">LAHARI'S</span>
+    </a>
+    <p>Good food brings us together.</p>
+    <div class="social-links" aria-label="Social media">
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </div>
+    <small>© 2026 LAHARI'S. Made with care.</small>
+  </footer>
+</body>
+</html>
